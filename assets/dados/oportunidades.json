@@ -1,0 +1,12 @@
+[
+  { "id": 101, "empresa": "Minas Tech", "cargo": "Desenvolvedora Front-End", "requisitos": ["HTML", "CSS", "JavaScript"], "salario": 3800, "modalidade": "Presencial", "estado": "MG" },
+  { "id": 102, "empresa": "Uai Soluções", "cargo": "Programadora Web", "requisitos": ["HTML", "CSS", "JavaScript", "React"], "salario": 4900, "modalidade": "Presencial", "estado": "MG" },
+  { "id": 103, "empresa": "Inovação BH", "cargo": "Front-End Engineer Sênior", "requisitos": ["HTML", "CSS", "JavaScript", "Git", "Acessibilidade"], "salario": 8500, "modalidade": "Presencial", "estado": "MG" },
+  { "id": 104, "empresa": "Tech Gaúcha", "cargo": "Desenvolvedora JavaScript", "requisitos": ["HTML", "CSS", "JavaScript", "Git"], "salario": 5100, "modalidade": "Presencial", "estado": "RS" },
+  { "id": 105, "empresa": "Porto Alegre Code", "cargo": "Dev Web Pleno", "requisitos": ["HTML", "CSS", "JavaScript", "SEO", "React"], "salario": 6400, "modalidade": "Presencial", "estado": "RS" },
+  { "id": 106, "empresa": "Paulista Digital", "cargo": "Web Developer Pleno", "requisitos": ["HTML", "CSS", "JavaScript", "SEO"], "salario": 5300, "modalidade": "Presencial", "estado": "SP" },
+  { "id": 107, "empresa": "Alpha Ville Labs", "cargo": "Front-End Developer Jr", "requisitos": ["HTML", "CSS", "JavaScript", "Git", "Tailwind"], "salario": 4200, "modalidade": "Presencial", "estado": "SP" },
+  { "id": 108, "empresa": "Conecta Brasil", "cargo": "Especialista Front-End", "requisitos": ["HTML", "CSS", "JavaScript", "Git", "Acessibilidade"], "salario": 9500, "modalidade": "Remoto", "abrangencia": "Nacional" },
+  { "id": 109, "empresa": "Nuvem Segura", "cargo": "Dev Front-End Home Office", "requisitos": ["HTML", "CSS", "JavaScript", "React"], "salario": 5600, "modalidade": "Remoto", "abrangencia": "Sudeste" },
+  { "id": 110, "empresa": "Sul Sistemas", "cargo": "UI Developer Remoto", "requisitos": ["HTML", "CSS", "JavaScript", "SEO"], "salario": 6000, "modalidade": "Remoto", "abrangencia": "Sul" }
+]
