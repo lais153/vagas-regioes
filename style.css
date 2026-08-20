@@ -1,0 +1,173 @@
+:root {
+  --cor-principal: #6d28d9;
+  --cor-hover: #5b21b6;
+  --cor-fundo: #faf5ff;
+  --cor-card: #ffffff;
+  --cor-texto: #1e1b4b;
+  --cor-erro: #9f1239;
+  --cor-sucesso: #166534;
+  --cor-alerta: #9a3412;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.5;
+  padding: 1.5rem;
+}
+
+header, footer {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background-color: #1e1b4b;
+  color: #f3e8ff;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+main {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+section {
+  background: var(--cor-card);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(109, 40, 217, 0.05);
+  margin-bottom: 2rem;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #f3e8ff;
+  padding-bottom: 0.6rem;
+}
+
+.controle-form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+input[type="text"], select {
+  padding: 0.8rem;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Indicador de Foco Visível Único (Roxo) */
+input:focus, select:focus, button:focus {
+  outline: 3px solid var(--cor-principal);
+  outline-offset: 3px;
+}
+
+fieldset {
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 0.6rem;
+  color: var(--cor-principal);
+}
+
+.grade-checkbox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.grade-checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: var(--cor-principal);
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--cor-hover);
+}
+
+.alerta-erro {
+  color: var(--cor-erro);
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* Flexbox puro responsivo mudando nomes das classes */
+.grid-vagas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.item-vaga {
+  background: white;
+  border: 1px solid #e9d5ff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  flex: 1 1 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .item-vaga { flex: 1 1 calc(50% - 1.5rem); }
+}
+
+@media (min-width: 1024px) {
+  .item-vaga { flex: 1 1 calc(33.333% - 1.5rem); }
+}
+
+.borda-alta { border-top: 6px solid var(--cor-sucesso); }
+.borda-media { border-top: 6px solid var(--cor-alerta); }
+.borda-baixa { border-top: 6px solid var(--cor-erro); }
+
+.quadro-estatistico {
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
+  padding: 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.box-sugestao {
+  background: #f5f3ff;
+  border: 2px dashed var(--cor-principal);
+  padding: 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
