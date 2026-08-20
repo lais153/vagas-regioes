@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillMatch Regional - Painel da Região</title>
+  <meta name="description" content="Encontre oportunidades de desenvolvimento front-end com base na sua localização e competências técnicas.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header role="banner">
+    <h1>Conexão Regional - SkillMatch</h1>
+    <p>Sua ponte direta para o mercado de tecnologia local e remoto</p>
+  </header>
+
+  <main id="bloco-principal">
+    <!-- Formulário do Perfil da Candidata -->
+    <section aria-labelledby="cabecalho-perfil">
+      <h2 id="cabecalho-perfil">Ficha da Profissional</h2>
+      
+      <form id="form-cadastro" novalidate>
+        <div class="controle-form">
+          <label id="txt-nome" for="nome-usuario">Nome Completo:</label>
+          <input type="text" id="nome-usuario" name="nome-usuario" placeholder="Ex: Maria Silva" required>
+        </div>
+
+        <div class="controle-form">
+          <label id="txt-estado" for="seletor-uf">Localização (UF):</label>
+          <select id="seletor-uf" name="seletor-uf" required>
+            <option value="">Escolha seu estado...</option>
+            <option value="MG">Minas Gerais (MG)</option>
+            <option value="RS">Rio Grande do Sul (RS)</option>
+            <option value="SP">São Paulo (SP)</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Grade Acadêmica e Competências (Marque no mínimo 2)</legend>
+          <div class="grade-checkbox">
+            <label><input type="checkbox" name="skills" value="HTML"> HTML5</label>
+            <label><input type="checkbox" name="skills" value="CSS"> CSS3</label>
+            <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript ES6</label>
+            <label><input type="checkbox" name="skills" value="Git"> Git / GitHub</label>
+            <label><input type="checkbox" name="skills" value="React"> React.js</label>
+            <label><input type="checkbox" name="skills" value="SEO"> SEO Avançado</label>
+            <label><input type="checkbox" name="skills" value="Acessibilidade"> Acessibilidade Web</label>
+            <label><input type="checkbox" name="skills" value="Tailwind"> Tailwind CSS</label>
+          </div>
+        </fieldset>
+
+        <div class="controle-form check-unico">
+          <label>
+            <input type="checkbox" id="filtro-remoto" checked>
+            Exibir oportunidades remotas de outras regiões
+          </label>
+        </div>
+
+        <button type="submit">Efetuar Varredura de Mercado</button>
+        <div id="caixa-erro" class="alerta-erro" aria-live="assertive"></div>
+      </form>
+    </section>
+
+    <!-- Resultados -->
+    <section aria-labelledby="cabecalho-resultados">
+      <h2 id="cabecalho-resultados">Oportunidades Filtradas</h2>
+      
+      <div id="aviso-rede" aria-live="polite"></div>
+      <div id="bloco-indicadores" class="quadro-estatistico"></div>
+      <div id="vaga-recomenda"></div>
+      <div id="painel-oportunidades" class="grid-vagas"></div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 Conexão Regional SkillMatch - Portal de Empregabilidade.</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
